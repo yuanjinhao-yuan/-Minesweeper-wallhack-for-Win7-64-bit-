@@ -1,4 +1,4 @@
-# -Win7-64-Minesweeper-wallhack-for-Win7-64-bit-
+# 适用于win 7 64位的扫雷外挂程序
 A pure read-only C++ memory overlay tool for Win7 x64 Minesweeper. Using PEB base address and multi-level pointer chains, no memory modification.
 MineMarker x64 🚩
 https://img.shields.io/badge/Platform-Windows%207%20x64-blue.svg
