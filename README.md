@@ -1,11 +1,11 @@
-# 适用于win 7 64位的扫雷外挂程序
+# 适用于win 7 的扫雷外挂程序
 A pure read-only C++ memory overlay tool for Win7 x64 Minesweeper. Using PEB base address and multi-level pointer chains, no memory modification.
 MineMarker x64 🚩
 https://img.shields.io/badge/Platform-Windows%207%20x64-blue.svg
 https://img.shields.io/badge/Language-C%2B%2B17-orange.svg
 https://img.shields.io/badge/License-MIT-green.svg
 
-MineMarker x64 是一款针对 Windows 7 x64 自带扫雷（MineSweeper.exe）的开源辅助工具。
+MineMarker x64 是一款针对 Windows 7 自带扫雷（MineSweeper.exe）的开源辅助工具。
 <img width="1272" height="715" alt="屏幕截图 2026-12-06 125557" src="https://github.com/user-attachments/assets/29c39a19-f730-42b7-854d-03e70c16d903" />
 <img width="1218" height="658" alt="屏幕截图 2026-12-06 142258" src="https://github.com/user-attachments/assets/2d1e1cf3-5ac0-4996-9ace-55b51cabe234" />
 使用方式必须要先打开扫雷，点开一个格子。然后再启动应用，确认 DII 和 C++应用在同目录。最高可支持9×9到20×20的格子。暂不支持最高难度。
@@ -45,7 +45,7 @@ DLL 注入：通过 VirtualAllocEx + WriteProcessMemory + CreateRemoteThread 经
 编译环境
 Visual Studio 2019/2022 (MSVC x64) 或 MinGW-w64
 
-项目已提供 build_x64.bat，纯 ASCII 编写，可直接双击编译。
+项目已提供批处理脚本，纯 ASCII 编写，可直接双击编译。
 
 运行方式
 1. 外部只读模式（推荐）：
@@ -58,7 +58,7 @@ mine_marker_x64.exe
 
 cmd
 mine_marker_x64.exe -overlay
-3. DLL 注入模式（慎用，仅限测试）：
+3. DLL 注入
 
 cmd
 mine_marker_x64.exe -inject
